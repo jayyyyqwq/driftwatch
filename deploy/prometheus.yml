@@ -1,0 +1,10 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: driftwatch
+    static_configs:
+      - targets: ["driftwatch:8000"]
+
+rule_files:
+  - /etc/prometheus/alerts.yml

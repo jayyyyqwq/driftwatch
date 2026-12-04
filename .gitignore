@@ -1,0 +1,13 @@
+.env
+*.verdicts.jsonl
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+out/
+
+# Local publishing materials
+/linkedin.md
+/github.sh

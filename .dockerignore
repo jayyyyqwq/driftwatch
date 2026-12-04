@@ -1,0 +1,8 @@
+.git
+.github
+.env
+target
+.venv
+bin
+out
+__pycache__

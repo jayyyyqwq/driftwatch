@@ -1,0 +1,10 @@
+groups:
+  - name: driftwatch
+    rules:
+      - alert: FeatureDrift
+        expr: driftwatch_status == 2
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Feature {{ $labels.feature }} has drifted from its reference for 10 minutes"
