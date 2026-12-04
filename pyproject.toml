@@ -5,7 +5,7 @@ description = "Feature drift monitor for live model inputs: PSI and KS over slid
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-dependencies = ["numpy>=1.26"]
+dependencies = ["numpy>=2.4.6"]
 
 [project.scripts]
 driftwatch = "driftwatch.cli:main"
