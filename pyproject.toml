@@ -12,7 +12,7 @@ driftwatch = "driftwatch.cli:main"
 
 [dependency-groups]
 dev = [
-    "pytest>=8",
+    "pytest>=9.2.0",
     "ruff>=0.6",
     "scipy>=1.17.1",
 ]
