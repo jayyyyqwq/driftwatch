@@ -14,7 +14,7 @@ driftwatch = "driftwatch.cli:main"
 dev = [
     "pytest>=8",
     "ruff>=0.6",
-    "scipy>=1.17.1",
+    "scipy>=1.18.1",
 ]
 
 [build-system]
